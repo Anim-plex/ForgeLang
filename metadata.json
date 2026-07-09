@@ -1,0 +1,6 @@
+{
+  "name": "ForgeLang",
+  "description": "An interactive, project-based learning platform for systems and backend programming with Python, Go, Rust, C++, and Shell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
